@@ -17,7 +17,7 @@ This page contains a rough outline of the topics we'd like to cover in this proj
 | |
 | **Simple Algorithms** |
 | Teleportation | [Teleportation](https://github.com/Microsoft/QuantumKatas/tree/master/Teleportation) | :white_check_mark: |
-| Superdense coding | | :hourglass_flowing_sand: |
+| Superdense coding | [SuperdenseCoding](https://github.com/Microsoft/QuantumKatas/tree/master/SuperdenseCoding) | :white_check_mark: |
 | Deutsch-Jozsa and Bernstein-Vazirani algorithms | [DeutschJozsaAlgorithm](https://github.com/Microsoft/QuantumKatas/tree/master/DeutschJozsaAlgorithm) | :white_check_mark: |
 | Simon's algorithm | | :hourglass_flowing_sand: |
 | |
