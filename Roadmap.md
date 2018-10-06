@@ -25,6 +25,9 @@ This page contains a rough outline of the topics we'd like to cover in this proj
 | Grover search | | :hourglass_flowing_sand: |
 | Shor's algorithm | | :white_large_square: |
 | |
+| **Quantum Cryptography** |
+| Quantum key distribution | [discuss](https://github.com/Microsoft/QuantumKatas/issues/28) | :hourglass_flowing_sand: |
+| |
 | **Quantum Error Correction** |
 | Bit flip code | [QEC_BitFlipCode](https://github.com/Microsoft/QuantumKatas/tree/master/QEC_BitFlipCode) | :white_check_mark: |
 | Sign flip code | | :hourglass_flowing_sand: |
