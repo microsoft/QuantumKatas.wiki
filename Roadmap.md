@@ -13,7 +13,7 @@ This page contains a rough outline of the topics we'd like to cover in this proj
 | Basic gates | [BasicGates](https://github.com/Microsoft/QuantumKatas/tree/master/BasicGates) | :white_check_mark: |
 | Superposition | [Superposition](https://github.com/Microsoft/QuantumKatas/tree/master/Superposition) | :white_check_mark: |
 | Measurements | [Measurements](https://github.com/Microsoft/QuantumKatas/tree/master/Measurements) | :white_check_mark: |
-| Joint measurements | | :hourglass_flowing_sand: |
+| Joint (parity) measurements | | :hourglass_flowing_sand: |
 | |
 | **Simple Algorithms** |
 | Teleportation | [Teleportation](https://github.com/Microsoft/QuantumKatas/tree/master/Teleportation) | :white_check_mark: |
@@ -22,8 +22,11 @@ This page contains a rough outline of the topics we'd like to cover in this proj
 | Simon's algorithm | [SimonsAlgorithm](https://github.com/Microsoft/QuantumKatas/tree/master/SimonsAlgorithm) | :white_check_mark: |
 | |
 | **Algorithms** |
-| Grover search | | :hourglass_flowing_sand: |
+| Grover's algorithm | [GroversAlgorithm](https://github.com/Microsoft/QuantumKatas/tree/master/GroversAlgorithm) | :white_check_mark: |
 | Shor's algorithm | | :white_large_square: |
+| |
+| **Tools/Libraries** |
+| Quantum arithmetic | | :white_large_square: |
 | |
 | **Quantum Cryptography** |
 | Quantum key distribution | [discuss](https://github.com/Microsoft/QuantumKatas/issues/28) | :hourglass_flowing_sand: |
