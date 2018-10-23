@@ -13,7 +13,7 @@ This page contains a rough outline of the topics we'd like to cover in this proj
 | Basic gates | [BasicGates](https://github.com/Microsoft/QuantumKatas/tree/master/BasicGates) | :white_check_mark: |
 | Superposition | [Superposition](https://github.com/Microsoft/QuantumKatas/tree/master/Superposition) | :white_check_mark: |
 | Measurements | [Measurements](https://github.com/Microsoft/QuantumKatas/tree/master/Measurements) | :white_check_mark: |
-| Joint (parity) measurements | | :hourglass_flowing_sand: |
+| Joint (parity) measurements | [JointMeasurements](https://github.com/Microsoft/QuantumKatas/tree/master/JointMeasurements) | :white_check_mark: |
 | |
 | **Simple Algorithms** |
 | Teleportation | [Teleportation](https://github.com/Microsoft/QuantumKatas/tree/master/Teleportation) | :white_check_mark: |
@@ -23,10 +23,12 @@ This page contains a rough outline of the topics we'd like to cover in this proj
 | |
 | **Algorithms** |
 | Grover's algorithm | [GroversAlgorithm](https://github.com/Microsoft/QuantumKatas/tree/master/GroversAlgorithm) | :white_check_mark: |
-| Shor's algorithm | | :white_large_square: |
+| Shor's algorithm | [discuss](https://github.com/Microsoft/QuantumKatas/issues/37) | :hourglass_flowing_sand: |
 | |
 | **Tools/Libraries** |
-| Quantum arithmetic | | :white_large_square: |
+| Fourier transform (build up to Draper adder) | | :white_large_square: |
+| Quantum ripple-carry adder | | :white_large_square: |
+| Phase estimation | | :hourglass_flowing_sand: |
 | |
 | **Quantum Cryptography** |
 | Quantum key distribution | [discuss](https://github.com/Microsoft/QuantumKatas/issues/28) | :hourglass_flowing_sand: |
@@ -35,4 +37,5 @@ This page contains a rough outline of the topics we'd like to cover in this proj
 | Bit flip code | [QEC_BitFlipCode](https://github.com/Microsoft/QuantumKatas/tree/master/QEC_BitFlipCode) | :white_check_mark: |
 | Sign flip code | | :hourglass_flowing_sand: |
 | Shor code | | :white_large_square: |
+| Steane code | | :white_large_square: |
 
