@@ -10,31 +10,33 @@ This page contains a rough outline of the topics we'd like to cover in this proj
 | Unit testing | | :white_large_square: |
 | |
 | **Quantum Computing Concepts** |
-| Basic gates | [BasicGates](https://github.com/Microsoft/QuantumKatas/tree/master/BasicGates) | :white_check_mark: |
-| Superposition | [Superposition](https://github.com/Microsoft/QuantumKatas/tree/master/Superposition) | :white_check_mark: |
-| Measurements | [Measurements](https://github.com/Microsoft/QuantumKatas/tree/master/Measurements) | :white_check_mark: |
-| Joint (parity) measurements | [JointMeasurements](https://github.com/Microsoft/QuantumKatas/tree/master/JointMeasurements) | :white_check_mark: |
+| Basic gates | [BasicGates](https://github.com/Microsoft/QuantumKatas/tree/master/BasicGates) | :heavy_check_mark: |
+| Superposition | [Superposition](https://github.com/Microsoft/QuantumKatas/tree/master/Superposition) | :heavy_check_mark: |
+| Measurements | [Measurements](https://github.com/Microsoft/QuantumKatas/tree/master/Measurements) | :heavy_check_mark: |
+| Joint (parity) measurements | [JointMeasurements](https://github.com/Microsoft/QuantumKatas/tree/master/JointMeasurements) | :heavy_check_mark: |
 | |
 | **Simple Algorithms** |
-| Teleportation | [Teleportation](https://github.com/Microsoft/QuantumKatas/tree/master/Teleportation) | :white_check_mark: |
-| Superdense coding | [SuperdenseCoding](https://github.com/Microsoft/QuantumKatas/tree/master/SuperdenseCoding) | :white_check_mark: |
-| Deutsch-Jozsa and Bernstein-Vazirani algorithms | [DeutschJozsaAlgorithm](https://github.com/Microsoft/QuantumKatas/tree/master/DeutschJozsaAlgorithm) | :white_check_mark: |
-| Simon's algorithm | [SimonsAlgorithm](https://github.com/Microsoft/QuantumKatas/tree/master/SimonsAlgorithm) | :white_check_mark: |
+| Teleportation | [Teleportation](https://github.com/Microsoft/QuantumKatas/tree/master/Teleportation) | :heavy_check_mark: |
+| Superdense coding | [SuperdenseCoding](https://github.com/Microsoft/QuantumKatas/tree/master/SuperdenseCoding) | :heavy_check_mark: |
+| Deutsch-Jozsa and Bernstein-Vazirani algorithms | [DeutschJozsaAlgorithm](https://github.com/Microsoft/QuantumKatas/tree/master/DeutschJozsaAlgorithm) | :heavy_check_mark: |
+| Simon's algorithm | [SimonsAlgorithm](https://github.com/Microsoft/QuantumKatas/tree/master/SimonsAlgorithm) | :heavy_check_mark: |
+| Entanglement games (CHSH, Mermin etc.) | | :white_large_square: |
 | |
 | **Algorithms** |
-| Grover's algorithm | [GroversAlgorithm](https://github.com/Microsoft/QuantumKatas/tree/master/GroversAlgorithm) | :white_check_mark: |
+| Grover's algorithm | [GroversAlgorithm](https://github.com/Microsoft/QuantumKatas/tree/master/GroversAlgorithm) | :heavy_check_mark: |
+| Using Grover's algorithm for solving problems | | :hourglass_flowing_sand: |
 | Shor's algorithm | [discuss](https://github.com/Microsoft/QuantumKatas/issues/37) | :hourglass_flowing_sand: |
 | |
 | **Tools/Libraries** |
-| Fourier transform (build up to Draper adder) | | :white_large_square: |
+| Quantum Fourier transform (build up to Draper adder) | | :white_large_square: |
 | Quantum ripple-carry adder | | :white_large_square: |
-| Phase estimation | | :hourglass_flowing_sand: |
+| Phase estimation (needs a section on iterative phase estimation) | [PhaseEstimation](https://github.com/Microsoft/QuantumKatas/tree/master/PhaseEstimation) | :ok: |
 | |
 | **Quantum Cryptography** |
 | Quantum key distribution | [discuss](https://github.com/Microsoft/QuantumKatas/issues/28) | :hourglass_flowing_sand: |
 | |
 | **Quantum Error Correction** |
-| Bit flip code | [QEC_BitFlipCode](https://github.com/Microsoft/QuantumKatas/tree/master/QEC_BitFlipCode) | :white_check_mark: |
+| Bit flip code | [QEC_BitFlipCode](https://github.com/Microsoft/QuantumKatas/tree/master/QEC_BitFlipCode) | :heavy_check_mark: |
 | Sign flip code | | :hourglass_flowing_sand: |
 | Shor code | | :white_large_square: |
 | Steane code | | :white_large_square: |
