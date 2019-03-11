@@ -24,7 +24,7 @@ This page contains a rough outline of the topics we'd like to cover in this proj
 | |
 | **Algorithms** |
 | Grover's algorithm | [GroversAlgorithm](https://github.com/Microsoft/QuantumKatas/tree/master/GroversAlgorithm) | :heavy_check_mark: |
-| Using Grover's algorithm for solving problems | | :hourglass_flowing_sand: |
+| Using Grover's algorithm for solving SAT problems | [SolveSATWithGrover](https://github.com/Microsoft/QuantumKatas/blob/master/SolveSATWithGrover) | :heavy_check_mark: |
 | Shor's algorithm | [discuss](https://github.com/Microsoft/QuantumKatas/issues/37) | :hourglass_flowing_sand: |
 | |
 | **Tools/Libraries** |
@@ -40,4 +40,6 @@ This page contains a rough outline of the topics we'd like to cover in this proj
 | Sign flip code | | :hourglass_flowing_sand: |
 | Shor code | | :white_large_square: |
 | Steane code | | :white_large_square: |
-
+| |
+| **Bonus Topics** |
+| Implement a unitary with a certain pattern of zero/non-zero elements | [UnitaryPatterns](https://github.com/Microsoft/QuantumKatas/blob/master/UnitaryPatterns) | :heavy_check_mark: |
