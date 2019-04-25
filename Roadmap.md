@@ -19,21 +19,29 @@ This page contains a rough outline of the topics we'd like to cover in this proj
 | Teleportation | [Teleportation](https://github.com/Microsoft/QuantumKatas/tree/master/Teleportation) | :heavy_check_mark: |
 | Superdense coding | [SuperdenseCoding](https://github.com/Microsoft/QuantumKatas/tree/master/SuperdenseCoding) | :heavy_check_mark: |
 | Deutsch-Jozsa and Bernstein-Vazirani algorithms | [DeutschJozsaAlgorithm](https://github.com/Microsoft/QuantumKatas/tree/master/DeutschJozsaAlgorithm) | :heavy_check_mark: |
-| Simon's algorithm | [SimonsAlgorithm](https://github.com/Microsoft/QuantumKatas/tree/master/SimonsAlgorithm) | :heavy_check_mark: |
-| Entanglement games (CHSH, Mermin etc.) | | :white_large_square: |
 | |
-| **Algorithms** |
+| **Entanglement Games** |
+| CHSH game | [CHSHGame](https://github.com/Microsoft/QuantumKatas/tree/master/CHSHGame) | :heavy_check_mark: |
+| GHZ game | [GHZGame](https://github.com/Microsoft/QuantumKatas/tree/master/GHZGame) | :heavy_check_mark: |
+| Mermin-Peres magic square game | [in progress](https://github.com/Microsoft/QuantumKatas/pull/87) | :hourglass_flowing_sand: |
+| |
+| **Grover's Algorithm** |
 | Grover's algorithm | [GroversAlgorithm](https://github.com/Microsoft/QuantumKatas/tree/master/GroversAlgorithm) | :heavy_check_mark: |
 | Using Grover's algorithm for solving SAT problems | [SolveSATWithGrover](https://github.com/Microsoft/QuantumKatas/blob/master/SolveSATWithGrover) | :heavy_check_mark: |
+| Using Grover's algorithm for solving graph coloring problems | [in progress](https://github.com/Microsoft/QuantumKatas/pull/82) | :hourglass_flowing_sand: |
+| |
+| **Algorithms** |
+| Simon's algorithm | [SimonsAlgorithm](https://github.com/Microsoft/QuantumKatas/tree/master/SimonsAlgorithm) | :heavy_check_mark: |
+| Hidden shift problem | [in progress](https://github.com/Microsoft/QuantumKatas/pull/83) | :hourglass_flowing_sand: |
 | Shor's algorithm | [discuss](https://github.com/Microsoft/QuantumKatas/issues/37) | :hourglass_flowing_sand: |
 | |
 | **Tools/Libraries** |
-| Quantum Fourier transform (build up to Draper adder) | | :white_large_square: |
-| Quantum ripple-carry adder | | :white_large_square: |
+| Quantum Fourier transform (build up to Draper adder) | [in progress](https://github.com/Microsoft/QuantumKatas/pull/88) | :hourglass_flowing_sand: |
+| Quantum ripple-carry adder | [in progress](https://github.com/Microsoft/QuantumKatas/pull/84) | :hourglass_flowing_sand: |
 | Phase estimation (needs a section on iterative phase estimation) | [PhaseEstimation](https://github.com/Microsoft/QuantumKatas/tree/master/PhaseEstimation) | :ok: |
 | |
 | **Quantum Cryptography** |
-| Quantum key distribution | [discuss](https://github.com/Microsoft/QuantumKatas/issues/28) | :hourglass_flowing_sand: |
+| Quantum key distribution - BB84 algorithm | [in progress](https://github.com/Microsoft/QuantumKatas/pull/89) / [discuss](https://github.com/Microsoft/QuantumKatas/issues/28) | :hourglass_flowing_sand: |
 | |
 | **Quantum Error Correction** |
 | Bit flip code | [QEC_BitFlipCode](https://github.com/Microsoft/QuantumKatas/tree/master/QEC_BitFlipCode) | :heavy_check_mark: |
