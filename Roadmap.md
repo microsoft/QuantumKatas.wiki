@@ -23,7 +23,7 @@ This page contains a rough outline of the topics we'd like to cover in this proj
 | **Entanglement Games** |
 | CHSH game | [CHSHGame](https://github.com/Microsoft/QuantumKatas/tree/master/CHSHGame) | :heavy_check_mark: |
 | GHZ game | [GHZGame](https://github.com/Microsoft/QuantumKatas/tree/master/GHZGame) | :heavy_check_mark: |
-| Mermin-Peres magic square game | [in progress](https://github.com/Microsoft/QuantumKatas/pull/87) | :hourglass_flowing_sand: |
+| Mermin-Peres magic square game | [MagicSquareGame](https://github.com/Microsoft/QuantumKatas/tree/master/MagicSquareGame) | :heavy_check_mark: |
 | |
 | **Grover's Algorithm** |
 | Grover's algorithm | [GroversAlgorithm](https://github.com/Microsoft/QuantumKatas/tree/master/GroversAlgorithm) | :heavy_check_mark: |
