@@ -28,7 +28,7 @@ This page contains a rough outline of the topics we'd like to cover in this proj
 | **Grover's Algorithm** |
 | Grover's algorithm | [GroversAlgorithm](https://github.com/Microsoft/QuantumKatas/tree/master/GroversAlgorithm) | :heavy_check_mark: |
 | Using Grover's algorithm for solving SAT problems | [SolveSATWithGrover](https://github.com/Microsoft/QuantumKatas/blob/master/SolveSATWithGrover) | :heavy_check_mark: |
-| Using Grover's algorithm for solving graph coloring problems | [in progress](https://github.com/Microsoft/QuantumKatas/pull/82) | :hourglass_flowing_sand: |
+| Using Grover's algorithm for solving graph coloring problems | [GraphColoring](https://github.com/microsoft/QuantumKatas/tree/master/GraphColoring) | :heavy_check_mark: |
 | |
 | **Algorithms** |
 | Simon's algorithm | [SimonsAlgorithm](https://github.com/Microsoft/QuantumKatas/tree/master/SimonsAlgorithm) | :heavy_check_mark: |
