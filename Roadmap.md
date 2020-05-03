@@ -38,10 +38,13 @@ This page contains a rough outline of the topics we'd like to cover in this proj
 | [Simon's algorithm (kata)](https://github.com/Microsoft/QuantumKatas/tree/master/SimonsAlgorithm) | :heavy_check_mark: |
 | |
 | **Grover's Algorithm** |
+| Implementing Grover's algorithm (tutorial) | :white_large_square: |
 | [Implementing Grover's algorithm (kata)](https://github.com/Microsoft/QuantumKatas/tree/master/GroversAlgorithm) | :heavy_check_mark: |
 | [Exploring Grover's algorithm (tutorial)](https://github.com/microsoft/QuantumKatas/blob/master/tutorials/ExploringGroversAlgorithm) | :heavy_check_mark: |
 | [Using Grover's algorithm for solving SAT problems (kata)](https://github.com/Microsoft/QuantumKatas/blob/master/SolveSATWithGrover) | :heavy_check_mark: |
 | [Using Grover's algorithm for solving graph coloring problems (kata)](https://github.com/microsoft/QuantumKatas/blob/master/GraphColoring) | :heavy_check_mark: |
+| Using Grover's algorithm for solving cryptarithms | :white_large_square: |
+| Using Grover's algorithm for database search (and why it is not a good idea) | :white_large_square: |
 | |
 | **Tools and libraries/Building up to Shor's algorithm** |
 | [Quantum Fourier transform (kata)](https://github.com/microsoft/QuantumKatas/blob/master/QFT) | :hourglass_flowing_sand: |
