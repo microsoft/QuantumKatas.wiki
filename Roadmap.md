@@ -26,7 +26,7 @@ This page contains a rough outline of the topics we'd like to cover in this proj
 | [Joint (parity) measurements (kata)](https://github.com/Microsoft/QuantumKatas/tree/master/JointMeasurements) | :heavy_check_mark: |
 | |
 | **Simple Algorithms** |
-| Random number generator (tutorial) | :hourglass_flowing_sand: |
+| [Random number generator (tutorial)](https://github.com/microsoft/QuantumKatas/tree/master/tutorials/RandomNumberGeneration) | :heavy_check_mark: |
 | [Teleportation (kata)](https://github.com/Microsoft/QuantumKatas/tree/master/Teleportation) | :heavy_check_mark: |
 | [Superdense coding (kata)](https://github.com/Microsoft/QuantumKatas/tree/master/SuperdenseCoding) | :heavy_check_mark: |
 | |
