@@ -51,8 +51,8 @@ This page contains a rough outline of the topics we'd like to cover in this proj
 | QFT-based quantum arithmetic | :white_large_square: |
 | [Quantum phase estimation (kata)](https://github.com/Microsoft/QuantumKatas/tree/master/PhaseEstimation) | :heavy_check_mark: |
 | Iterative phase estimation | :white_large_square: |
-| [Quantum counting (in progress)](https://github.com/microsoft/QuantumKatas/pull/168) | :hourglass_flowing_sand: |
-| [Shor's algorithm (discuss)](https://github.com/Microsoft/QuantumKatas/issues/37) | :hourglass_flowing_sand: |
+| Quantum counting [(in progress)](https://github.com/microsoft/QuantumKatas/pull/168) | :hourglass_flowing_sand: |
+| Shor's algorithm [(discuss)](https://github.com/Microsoft/QuantumKatas/issues/37) | :hourglass_flowing_sand: |
 | |
 | **Reversible computing** |
 | [Truth tables (kata)](https://github.com/microsoft/QuantumKatas/blob/master/TruthTables) | :heavy_check_mark: |
@@ -69,10 +69,11 @@ This page contains a rough outline of the topics we'd like to cover in this proj
 | |
 | **Quantum Error Correction** |
 | [Bit flip code (kata)](https://github.com/Microsoft/QuantumKatas/tree/master/QEC_BitFlipCode) | :heavy_check_mark: |
-| Sign flip code | :hourglass_flowing_sand: |
-| Shor code | :white_large_square: |
+| Sign flip code [(discuss)](https://github.com/microsoft/QuantumKatas/issues/412) | :hourglass_flowing_sand: |
+| Shor code [(discuss)](https://github.com/microsoft/QuantumKatas/issues/412) | :hourglass_flowing_sand: |
 | Steane code | :white_large_square: |
 | |
 | **Bonus Topics** |
+| [Distinguish several unitaries (kata)](https://github.com/microsoft/QuantumKatas/blob/master/DistinguishUnitaries) | :heavy_check_mark: |
 | [Implement a unitary with a certain pattern of zero/non-zero elements (kata)](https://github.com/Microsoft/QuantumKatas/blob/master/UnitaryPatterns) | :heavy_check_mark: |
-| [Hidden shift problem (in progress)](https://github.com/Microsoft/QuantumKatas/pull/83) | :hourglass_flowing_sand: |
+| Hidden shift problem [(in progress)](https://github.com/Microsoft/QuantumKatas/pull/83) | :hourglass_flowing_sand: |
