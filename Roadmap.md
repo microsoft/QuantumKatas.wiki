@@ -45,9 +45,10 @@ This page contains a rough outline of the topics we'd like to cover in this proj
 | [Using Grover's algorithm for solving graph coloring problems (kata)](https://github.com/microsoft/QuantumKatas/blob/master/GraphColoring) | :heavy_check_mark: |
 | Using Grover's algorithm for solving cryptarithms | :white_large_square: |
 | Using Grover's algorithm for database search (and why it is not a good idea) | :white_large_square: |
+| Using Grover's algorithm for solving knapsack problem [(discuss)](https://github.com/microsoft/QuantumKatas/issues/416) | :hourglass_flowing_sand: |
 | |
 | **Tools and libraries/Building up to Shor's algorithm** |
-| [Quantum Fourier transform (kata)](https://github.com/microsoft/QuantumKatas/blob/master/QFT) | :hourglass_flowing_sand: |
+| [Quantum Fourier transform (kata)](https://github.com/microsoft/QuantumKatas/blob/master/QFT) | :heavy_check_mark: |
 | QFT-based quantum arithmetic | :white_large_square: |
 | [Quantum phase estimation (kata)](https://github.com/Microsoft/QuantumKatas/tree/master/PhaseEstimation) | :heavy_check_mark: |
 | Iterative phase estimation | :white_large_square: |
