@@ -79,3 +79,4 @@ This page contains a rough outline of the topics we'd like to cover in this proj
 | **Bonus Topics** |
 | [Implement a unitary with a certain pattern of zero/non-zero elements (kata)](https://github.com/Microsoft/QuantumKatas/tree/main/UnitaryPatterns) | :heavy_check_mark: |
 | Hidden shift problem [(in progress)](https://github.com/Microsoft/QuantumKatas/pull/83) | :hourglass_flowing_sand: |
+| [Quantum classification (tutorial)](https://github.com/microsoft/QuantumKatas/tree/main/tutorials/QuantumClassification) | :heavy_check_mark: |
