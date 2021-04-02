@@ -22,7 +22,7 @@ This page contains a rough outline of the topics we'd like to cover in this proj
 | **Quantum Computing Concepts: Measurements** |
 | Probability theory (tutorial) | :white_large_square: |
 | [Single-qubit measurements (tutorial)](https://github.com/microsoft/QuantumKatas/tree/main/tutorials/SingleQubitSystemMeasurements) | :heavy_check_mark: |
-| Multi-qubit system measurements (tutorial) | :hourglass_flowing_sand: |
+| [Multi-qubit system measurements (tutorial)](https://github.com/microsoft/QuantumKatas/pull/601) | :hourglass_flowing_sand: |
 | [Measurements (kata)](https://github.com/Microsoft/QuantumKatas/tree/main/Measurements) | :heavy_check_mark: |
 | [Distinguish several unitaries (kata)](https://github.com/microsoft/QuantumKatas/tree/main/DistinguishUnitaries) | :heavy_check_mark: |
 | [Joint (parity) measurements (kata)](https://github.com/Microsoft/QuantumKatas/tree/main/JointMeasurements) | :heavy_check_mark: |
@@ -45,9 +45,8 @@ This page contains a rough outline of the topics we'd like to cover in this proj
 | [Exploring Grover's algorithm (tutorial)](https://github.com/microsoft/QuantumKatas/tree/main/tutorials/ExploringGroversAlgorithm) | :heavy_check_mark: |
 | [Using Grover's algorithm for solving SAT problems (kata)](https://github.com/Microsoft/QuantumKatas/tree/main/SolveSATWithGrover) | :heavy_check_mark: |
 | [Using Grover's algorithm for solving graph coloring problems (kata)](https://github.com/microsoft/QuantumKatas/tree/main/GraphColoring) | :heavy_check_mark: |
-| Using Grover's algorithm for solving cryptarithms | :white_large_square: |
 | Using Grover's algorithm for database search (and why it is not a good idea) | :white_large_square: |
-| Using Grover's algorithm for solving knapsack problem [(discuss)](https://github.com/microsoft/QuantumKatas/issues/416) | :hourglass_flowing_sand: |
+| [Using Grover's algorithm for solving knapsack problem](https://github.com/microsoft/QuantumKatas/pull/457) | :hourglass_flowing_sand: |
 | |
 | **Tools and libraries/Building up to Shor's algorithm** |
 | [Quantum Fourier transform (kata)](https://github.com/microsoft/QuantumKatas/tree/main/QFT) | :heavy_check_mark: |
