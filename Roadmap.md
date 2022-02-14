@@ -7,7 +7,8 @@ This page contains a rough outline of the topics we'd like to cover in this proj
 | **Introduction to Q#** |
 | Classical language features | :white_large_square: |
 | Defining quantum operations *(includes adjoint and controlled syntax)* | :white_large_square: |
-| Debugging and testing (tutorial) | :white_large_square: |
+| [Visualization tools (tutorial)](https://github.com/microsoft/QuantumKatas/tree/main/tutorials/VisualizationTools) | :heavy_check_mark: |
+| Testing (tutorial) | :white_large_square: |
 | | 
 | **Quantum Computing Concepts: Qubits and Gates** |
 | [Complex arithmetic (tutorial)](https://github.com/microsoft/QuantumKatas/tree/main/tutorials/ComplexArithmetic) | :heavy_check_mark: |
@@ -22,7 +23,7 @@ This page contains a rough outline of the topics we'd like to cover in this proj
 | **Quantum Computing Concepts: Measurements** |
 | Probability theory (tutorial) | :white_large_square: |
 | [Single-qubit measurements (tutorial)](https://github.com/microsoft/QuantumKatas/tree/main/tutorials/SingleQubitSystemMeasurements) | :heavy_check_mark: |
-| [Multi-qubit system measurements (tutorial)](https://github.com/microsoft/QuantumKatas/pull/601) | :hourglass_flowing_sand: |
+| [Multi-qubit system measurements (tutorial)](https://github.com/microsoft/QuantumKatas/tree/main/tutorials/MultiQubitSystemMeasurements) | :heavy_check_mark: |
 | [Measurements (kata)](https://github.com/Microsoft/QuantumKatas/tree/main/Measurements) | :heavy_check_mark: |
 | [Distinguish several unitaries (kata)](https://github.com/microsoft/QuantumKatas/tree/main/DistinguishUnitaries) | :heavy_check_mark: |
 | [Joint (parity) measurements (kata)](https://github.com/Microsoft/QuantumKatas/tree/main/JointMeasurements) | :heavy_check_mark: |
@@ -34,6 +35,7 @@ This page contains a rough outline of the topics we'd like to cover in this proj
 | |
 | **Quantum Oracles and Simple Oracle Algorithms** |
 | [Quantum oracles (tutorial)](https://github.com/microsoft/QuantumKatas/tree/main/tutorials/Oracles) | :heavy_check_mark: |
+| Marking oracles (in progress) | :hourglass_flowing_sand: |
 | [Deutsch-Jozsa algorithm (tutorial)](https://github.com/microsoft/QuantumKatas/tree/main/tutorials/ExploringDeutschJozsaAlgorithm) | :heavy_check_mark: |
 | [Deutsch-Jozsa and Bernstein-Vazirani algorithms (kata)](https://github.com/Microsoft/QuantumKatas/tree/main/DeutschJozsaAlgorithm) | :heavy_check_mark: |
 | [Simon's algorithm (in progress)](https://github.com/microsoft/QuantumKatas/pull/327) | :hourglass_flowing_sand: |
@@ -46,7 +48,7 @@ This page contains a rough outline of the topics we'd like to cover in this proj
 | [Using Grover's algorithm for solving SAT problems (kata)](https://github.com/Microsoft/QuantumKatas/tree/main/SolveSATWithGrover) | :heavy_check_mark: |
 | [Using Grover's algorithm for solving graph coloring problems (kata)](https://github.com/microsoft/QuantumKatas/tree/main/GraphColoring) | :heavy_check_mark: |
 | Using Grover's algorithm for database search (and why it is not a good idea) | :white_large_square: |
-| [Using Grover's algorithm for solving knapsack problem](https://github.com/microsoft/QuantumKatas/pull/457) | :hourglass_flowing_sand: |
+| [Using Grover's algorithm for solving knapsack problem](https://github.com/microsoft/QuantumKatas/tree/main/BoundedKnapsack) | :heavy_check_mark: |
 | |
 | **Tools and libraries/Building up to Shor's algorithm** |
 | [Quantum Fourier transform (kata)](https://github.com/microsoft/QuantumKatas/tree/main/QFT) | :heavy_check_mark: |
@@ -67,7 +69,7 @@ This page contains a rough outline of the topics we'd like to cover in this proj
 | |
 | **Quantum Cryptography** |
 | [Quantum key distribution - BB84 protocol (kata/tutorial)](https://github.com/microsoft/QuantumKatas/tree/main/KeyDistribution_BB84) | :heavy_check_mark: |
-| Quantum key distribution - E91 protocol | :white_large_square: |
+| [Quantum key distribution - E91 protocol](https://github.com/microsoft/QuantumKatas/pull/654) | :hourglass_flowing_sand: |
 | |
 | **Quantum Error Correction** |
 | [Bit flip code (kata)](https://github.com/Microsoft/QuantumKatas/tree/main/QEC_BitFlipCode) | :heavy_check_mark: |
