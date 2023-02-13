@@ -35,7 +35,7 @@ This page contains a rough outline of the topics we'd like to cover in this proj
 | |
 | **Quantum Oracles and Simple Oracle Algorithms** |
 | [Quantum oracles (tutorial)](https://github.com/microsoft/QuantumKatas/tree/main/tutorials/Oracles) | :heavy_check_mark: |
-| Marking oracles (in progress) | :hourglass_flowing_sand: |
+| [Marking oracles](https://github.com/microsoft/QuantumKatas/tree/main/MarkingOracles) | :heavy_check_mark: |
 | [Deutsch-Jozsa algorithm (tutorial)](https://github.com/microsoft/QuantumKatas/tree/main/tutorials/ExploringDeutschJozsaAlgorithm) | :heavy_check_mark: |
 | [Deutsch-Jozsa and Bernstein-Vazirani algorithms (kata)](https://github.com/Microsoft/QuantumKatas/tree/main/DeutschJozsaAlgorithm) | :heavy_check_mark: |
 | [Simon's algorithm (in progress)](https://github.com/microsoft/QuantumKatas/pull/327) | :hourglass_flowing_sand: |
